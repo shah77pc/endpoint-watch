@@ -1,0 +1,9 @@
+*.jsonl
+*.log
+*.etl
+*.evtx
+*.dmp
+*.zip
+output/
+captures/
+results/
