@@ -1,5 +1,7 @@
 # Endpoint Watch
 
+[![PowerShell CLI tests](https://github.com/shah77pc/endpoint-watch/actions/workflows/tests.yml/badge.svg)](https://github.com/shah77pc/endpoint-watch/actions/workflows/tests.yml)
+
 Endpoint Watch is a read-only Windows PowerShell prototype for endpoint
 triage. It inventories accessible process images and, optionally, loaded
 modules; checks Authenticode status for local files; reads selected hook

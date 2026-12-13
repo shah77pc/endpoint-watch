@@ -1,0 +1,14 @@
+name: PowerShell CLI tests
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run CLI regression checks
+        shell: cmd
+        run: powershell.exe -NoProfile -ExecutionPolicy Bypass -File .\Tests.ps1
